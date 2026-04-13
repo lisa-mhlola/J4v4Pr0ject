@@ -5,7 +5,7 @@
 /*
 package com.mycompany.l0gin;
 
-/**
+
  *
  * @author Student
  
@@ -24,16 +24,16 @@ public class Main{
         
         System.out.print("Enter last name: ");
         String lastName = scanner.nextLine();
-       */
+       
         System.out.print("Enter username(must contain _ and be max 5 characters): ");
         String userName = scanner.nextLine();
         
         System.out.print("Enter password(8= characters,capital, number, special character): ");
         String password =  scanner.nextLine();
-        /*
+*/        
         System.out.print("Enter cellphone number(eg +27123456789): ");
         String cellPhone =  scanner.nextLine();
-        
+/*        
         L0gin login = new L0gin(firstName, lastName, userName, password, cellPhone);
         
         System.out.println("\n" + login.registerUser());
