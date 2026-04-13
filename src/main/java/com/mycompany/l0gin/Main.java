@@ -8,15 +8,16 @@ package com.mycompany.l0gin;
  *
  * @author Student
  */
+/*
  import java.util.Scanner;
 
 public class Main{
     
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
-        
+ */       
         System.out.println("===Registration===");
-        
+   /*     
         System.out.print("Enter first name:");
         String firstName = scanner.nextLine();
         
